@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Montamos sua Festa - Tudo em 1</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        padding: 0;
+        background: #fff8f0;
+        color: #333;
+      }
+
+      header {
+        background-image: linear-gradient(
+          to right,
+          #FCF4C9,
+          #FEE3E2,
+          #FBCDF2,
+          #E8BEFA,
+          #ABBFFF,
+          #BBF3C0
+        );
+        color: #333;
+        text-align: center;
+        padding: 2rem 1rem;
+      }
+
+      section {
+        padding: 2rem;
+      }
+
+      .produtos {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 1.5rem;
+        justify-content: center;
+      }
+
+      .item {
+        background: white;
+        border: 1px solid #ddd;
+        border-radius: 16px;
+        padding: 1rem;
+        width: 250px;
+        text-align: center;
+        box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        transition: transform 0.2s ease, box-shadow 0.2s ease;
+        text-decoration: none;
+        color: inherit;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+      }
+
+      .item:hover {
+        transform: scale(1.03);
+        box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+      }
+
+      #home, #teste {
+        display: none;
+        min-height: 100vh;
+        flex-direction: column;
+      }
+
+      body:not(:target) #home,
+      body:target:not(#teste) #home {
+        display: flex;
+      }
+
+      #teste:target {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: 2rem;
+        color: #ff6f00;
+        flex-direction: column;
+        padding: 2rem;
+        text-align: center;
+      }
+
+      #teste img {
+        max-width: 300px;
+        height: auto;
+        margin-bottom: 1rem;
+      }
+
+      .voltar {
+        margin-top: 2rem;
+        font-size: 1.2rem;
+        text-decoration: none;
+        color: #ff6f00;
+        font-weight: bold;
+        border: 2px solid #ff6f00;
+        padding: 0.5rem 1rem;
+        border-radius: 8px;
+        transition: background-color 0.3s, color 0.3s;
+      }
+
+      .voltar:hover {
+        background-color: #ff6f00;
+        color: white;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="home">
+      <header>
+        <h1>Artes e Decoração</h1>
+        <p>Montamos sua festa</p>
+      </header>
+
+      <section>
+        <h2 style="text-align:center;">Nossos Diferenciais</h2>
+        <div class="produtos">
+          <a href="#teste" class="item">
+            <h3>Festa Tamanho G</h3>
+            <p>Pacote completo para grandes eventos. Ideal para 80+ convidados.</p>
+          </a>
+          <div class="item">
+            <h3>Festa Tamanho M</h3>
+            <p>Perfeito para festas médias. Atende até 50.</p>
+          </div>
+          <div class="item">
+            <h3>Festa Tamanho P</h3>
+            <p>Pacote prático para celebrações pequenas.</p>
+          </div>
+          <div class="item">
+            <h3>Festa Tamanho PP</h3>
+            <p>Compacto, ideal para mini festas.</p>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <h2 style="text-align:center;">Entre em Contato</h2>
+        <p style="text-align:center;">WhatsApp: (19) 99439‑4226 | Instagram: @montamos_seuSite</p>
+      </section>
+
+      <footer>
+        <p>&copy; 2025 Montamos Seu Site. Todos os direitos reservados.</p>
+      </footer>
+    </div>
+
+    <div id="teste">
+      <img src="3f1e2938-2ad4-4214-b62d-e6f733d756f6.png" alt="Balões de festa" />
+      <p>Teste</p>
+      <a href="#home" class="voltar">Voltar para a página principal</a>
+    </div>
+  </body>
+</html>
